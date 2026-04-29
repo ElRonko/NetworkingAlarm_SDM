@@ -1,0 +1,11 @@
+{
+  "name": "Network Alarm Executive Analyzer",
+  "description": "An interactive dashboard for network engineers to analyze alarm data from XLSX files, track ticket status, and generate executive reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Data Visualization",
+    "Excel Processing",
+    "Interactive Filtering",
+    "Executive Reporting"
+  ]
+}
